@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Python Beginner Tutorial</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#172033;line-height:1.6}
+  header{background:linear-gradient(135deg,#306998,#ffd43b);color:white;padding:55px 20px;text-align:center}
+  header h1{font-size:42px;margin:0 0 10px}
+  header p{font-size:19px;margin:0}
+  nav{background:#172033;padding:12px;text-align:center;position:sticky;top:0;z-index:5}
+  nav a{color:white;text-decoration:none;margin:0 12px;font-weight:bold}
+  .container{max-width:1050px;margin:auto;padding:25px 18px}
+  .card{background:white;border-radius:15px;padding:25px;margin:20px 0;box-shadow:0 5px 18px #00000012}
+  h2{color:#306998}
+  h3{color:#444}
+  pre{background:#172033;color:#f8f8f2;padding:18px;border-radius:10px;overflow:auto}
+  code{font-family:Consolas,monospace}
+  .tip{background:#fff7d6;border-left:5px solid #ffd43b;padding:12px 15px;border-radius:6px}
+  .btn{display:inline-block;background:#306998;color:white;padding:10px 18px;border-radius:8px;text-decoration:none;margin-top:10px}
+  .quiz button{margin:6px;padding:10px 15px;border:0;border-radius:7px;background:#e8eef5;cursor:pointer}
+  #result{font-weight:bold;margin-top:10px}
+  footer{text-align:center;background:#172033;color:white;padding:25px;margin-top:30px}
+  @media(max-width:600px){header h1{font-size:32px}nav a{display:inline-block;margin:5px}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🐍 Python for Beginners</h1>
+  <p>Learn Python step by step with simple examples</p>
+</header>
+
+<nav>
+  <a href="#start">Start</a>
+  <a href="#variables">Variables</a>
+  <a href="#input">Input</a>
+  <a href="#conditions">If/Else</a>
+  <a href="#loops">Loops</a>
+  <a href="#lists">Lists</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<main class="container">
+
+<section id="start" class="card">
+  <h2>1. What is Python?</h2>
+  <p>Python is an easy and popular programming language. It is used for websites, apps, automation, data science and AI.</p>
+  <div class="tip"><b>Beginner Tip:</b> Practice small programs every day.</div>
+</section>
+
+<section class="card">
+  <h2>2. Your First Python Program</h2>
+  <p>Use <b>print()</b> to show text on the screen.</p>
+<pre><code>print("Hello World!")
+print("I am learning Python")</code></pre>
+  <p><b>Output:</b></p>
+<pre><code>Hello World!
+I am learning Python</code></pre>
+</section>
+
+<section id="variables" class="card">
+  <h2>3. Variables</h2>
+  <p>A variable stores information such as a name, age or number.</p>
+<pre><code>name = "Komal"
+age = 18
+
+print(name)
+print(age)</code></pre>
+</section>
+
+<section id="input" class="card">
+  <h2>4. Input Function</h2>
+  <p><b>input()</b> lets the user enter information.</p>
+<pre><code>name = input("Enter your name: ")
+print("Hello", name)</code></pre>
+  <h3>Add Two Numbers</h3>
+<pre><code>a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
+
+sum = a + b
+print("Sum =", sum)</code></pre>
+</section>
+
+<section id="conditions" class="card">
+  <h2>5. If / Else</h2>
+  <p>Use if/else when your program needs to make a decision.</p>
+<pre><code>age = int(input("Enter your age: "))
+
+if age >= 18:
+    print("You are eligible")
+else:
+    print("You are not eligible")</code></pre>
+</section>
+
+<section id="loops" class="card">
+  <h2>6. Loops</h2>
+  <p>A loop repeats code.</p>
+  <h3>For Loop</h3>
+<pre><code>for i in range(1, 6):
+    print(i)</code></pre>
+  <p>Output: 1, 2, 3, 4, 5</p>
+
+  <h3>While Loop</h3>
+<pre><code>i = 1
+
+while i <= 5:
+    print(i)
+    i = i + 1</code></pre>
+</section>
+
+<section id="lists" class="card">
+  <h2>7. Python Lists</h2>
+  <p>A list stores multiple values in one variable.</p>
+<pre><code>fruits = ["Apple", "Mango", "Banana"]
+
+fruits.append("Orange")
+print(fruits)
+
+fruits.pop()
+print(fruits)
+
+fruits.remove("Mango")
+print(fruits)</code></pre>
+  <p><b>Important list methods:</b> append(), pop(), remove(), sort(), reverse()</p>
+</section>
+
+<section class="card">
+  <h2>8. Functions</h2>
+  <p>A function is a reusable block of code.</p>
+<pre><code>def greet(name):
+    print("Hello", name)
+
+greet("Komal")</code></pre>
+</section>
+
+<section class="card">
+  <h2>9. Beginner Practice</h2>
+  <ol>
+    <li>Print your name.</li>
+    <li>Take two numbers and add them.</li>
+    <li>Check whether a number is positive or negative.</li>
+    <li>Print numbers from 1 to 10 using a loop.</li>
+    <li>Create a list of five fruits and use append().</li>
+  </ol>
+</section>
+
+<section id="quiz" class="card quiz">
+  <h2>🎯 Beginner Quiz</h2>
+  <p><b>Which function is used to display output in Python?</b></p>
+  <button onclick="check('wrong')">input()</button>
+  <button onclick="check('correct')">print()</button>
+  <button onclick="check('wrong')">display()</button>
+  <div id="result"></div>
+</section>
+
+</main>
+
+<footer>
+  <p>🐍 Python Beginner Tutorial</p>
+  <p>Learn • Practice • Build</p>
+</footer>
+
+<script>
+function check(answer){
+  const result = document.getElementById("result");
+  if(answer === "correct"){
+    result.textContent = "✅ Correct! print() displays output.";
+  }else{
+    result.textContent = "❌ Try again!";
+  }
+}
+</script>
+
+</body>
+</html>
